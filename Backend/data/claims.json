@@ -1,0 +1,37 @@
+[
+  {
+    "id": "c1",
+    "offeringId": "2",
+    "founderId": "default",
+    "status": "approved",
+    "createdAt": "2026-01-30T13:48:20.625Z"
+  },
+  {
+    "id": "c2",
+    "offeringId": "6",
+    "founderId": "default",
+    "status": "pending",
+    "createdAt": "2026-01-30T13:48:20.627Z"
+  },
+  {
+    "id": "c1769867206991",
+    "offeringId": "2",
+    "founderId": "u1769864501110",
+    "status": "pending",
+    "createdAt": "2026-01-31T13:46:46.991Z"
+  },
+  {
+    "id": "c1769867225044",
+    "offeringId": "7",
+    "founderId": "u1769864501110",
+    "status": "pending",
+    "createdAt": "2026-01-31T13:47:05.044Z"
+  },
+  {
+    "id": "c1769867335170",
+    "offeringId": "5",
+    "founderId": "u1769864501110",
+    "status": "pending",
+    "createdAt": "2026-01-31T13:48:55.170Z"
+  }
+]
